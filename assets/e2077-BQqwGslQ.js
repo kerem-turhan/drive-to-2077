@@ -1,4 +1,4 @@
-import{c as e,i as t,l as n,n as r,r as i,t as a,u as o}from"./post-BC5-_fwQ.js";var s=(e,t)=>{let n=new e.Color(t);return`vec3(${n.r.toFixed(4)},${n.g.toFixed(4)},${n.b.toFixed(4)})`},c=e=>`${e.PATH_GLSL}
+import{c as e,i as t,l as n,n as r,r as i,t as a,u as o}from"./post-BiyBxMdD.js";var s=(e,t)=>{let n=new e.Color(t);return`vec3(${n.r.toFixed(4)},${n.g.toFixed(4)},${n.b.toFixed(4)})`},c=e=>`${e.PATH_GLSL}
 uniform float uS,uWrap,uWrapA;uniform vec4 uCurl; // start, twist rad/m, climb slope, sweep metres
 vec3 bend(vec3 p,inout vec3 n){
   float s=-p.z,px=pathX(s),lat=p.x-px,h=p.y,ns=-n.z;vec2 nc=n.xy;
